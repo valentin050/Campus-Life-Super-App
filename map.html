@@ -9,6 +9,7 @@
   <script src="js/script.js" defer></script>
 </head>
 <body>
+  <a class="visually-hidden-focusable" href="#main-content">Skip to main content</a>
   <!-- Shared campus navigation -->
   <header>
     <nav class="container campus-nav" aria-label="Main navigation">
@@ -18,7 +19,7 @@
       <a href="map.html" aria-current="page">Campus Map</a>
     </nav>
   </header>
-  <main class="container py-4">
+  <main id="main-content" tabindex="-1" class="container py-4">
     <h1>Find your way around</h1>
     <!-- The map and location list use the campus as a reference point. -->
     <div class="row g-3">

@@ -9,6 +9,7 @@
   <script src="js/script.js" defer></script>
 </head>
 <body>
+  <a class="visually-hidden-focusable" href="#main-content">Skip to main content</a>
   <!-- Shared campus navigation -->
   <header>
     <nav class="container campus-nav" aria-label="Main navigation">
@@ -18,9 +19,9 @@
       <a href="map.html">Campus Map</a>
     </nav>
   </header>
-  <main class="container py-4">
+  <main id="main-content" tabindex="-1" class="container py-4">
     <h1>Find a place to eat</h1>
-    <p>Sample hours for the MVP. <a href="https://www.lynchburg.edu/">Check university resources for current hours.</a></p>
+    <p>Dining hours shown are examples. <a href="https://www.lynchburg.edu/">Check university resources for current hours.</a></p>
     <!-- The selector changes the hours displayed below. -->
     <label for="day" class="form-label">Show hours for</label>
     <select id="day" class="form-select mb-3">

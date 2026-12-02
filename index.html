@@ -9,6 +9,7 @@
   <script src="js/script.js" defer></script>
 </head>
 <body>
+  <a class="visually-hidden-focusable" href="#main-content">Skip to main content</a>
   <!-- Shared campus navigation -->
   <header>
     <nav class="container campus-nav" aria-label="Main navigation">
@@ -18,14 +19,14 @@
       <a href="map.html">Campus Map</a>
     </nav>
   </header>
-  <main class="container py-4">
+  <main id="main-content" tabindex="-1" class="container py-4">
     <h1>Weather in Lynchburg</h1>
     <!-- Weather results are updated by script.js. -->
     <div class="row g-3 mb-3">
       <section class="col-md-6"><div class="panel h-100">
         <h2>Current conditions</h2>
         <p id="weather" role="status">Loading weather…</p>
-        <button id="refresh" class="btn btn-outline-primary">Refresh weather</button>
+        <button id="refresh" type="button" class="btn btn-outline-primary">Refresh weather</button>
       </div></section>
       <section class="col-md-6"><div class="panel h-100">
         <h2>Weather alerts</h2>
